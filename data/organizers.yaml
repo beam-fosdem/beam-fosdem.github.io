@@ -1,0 +1,22 @@
+# Organisers shown on the About Us page (shortcode: organizers).
+# Fields: name, github (login, also used for the avatar), website, mastodon (full URL). Leave out what doesn't apply.
+- name: Arjan Scherpenisse
+  github: arjan
+- name: Timmo Verlaan
+  github: tverlaan
+  mastodon: https://fosstodon.org/@timmoverlaan
+- name: Tonći Galić
+  github: Tuxified
+  mastodon: https://mastodon.social/@Tuxified
+- name: Arnaldo Cesco
+  github: annopaolo
+  website: https://annopaolo.github.io/
+  mastodon: https://mastodon.bida.im/@annopaolo
+- name: Riccardo Binetti
+  github: rbino
+  website: https://rbino.com
+  mastodon: https://patavium.social/@rbino
+- name: Davide Bettio
+  github: bettio
+  website: https://uninstall.it/
+  mastodon: https://fosstodon.org/@bettio

@@ -1,0 +1,16 @@
+{{/* Grid of organiser cards from data/organizers.yaml. */}}
+<div class="organizers not-prose">
+  {{ range hugo.Data.organizers }}
+    <div class="organizer">
+      {{ with .github }}<img class="organizer-avatar nozoom" src="https://github.com/{{ . }}.png?size=192" alt="" width="96" height="96" loading="lazy">{{ end }}
+      <div class="organizer-name">
+        {{ with .website }}<a href="{{ . }}">{{ end }}{{ .name }}{{ with .website }}</a>{{ end }}
+      </div>
+      <div class="organizer-links">
+        {{ with .website }}<a href="{{ . }}" title="Website" aria-label="Website"><i class="fas fa-globe"></i></a>{{ end }}
+        {{ with .mastodon }}<a href="{{ . }}" title="Mastodon" aria-label="Mastodon" rel="me"><i class="fab fa-mastodon"></i></a>{{ end }}
+        {{ with .github }}<a href="https://github.com/{{ . }}" title="GitHub" aria-label="GitHub"><i class="fab fa-github"></i></a>{{ end }}
+      </div>
+    </div>
+  {{ end }}
+</div>
