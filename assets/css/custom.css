@@ -107,9 +107,7 @@ h1, h2, h3, h4, h5, h6,
 .organizer {
   display: flex; flex-direction: column; align-items: center; text-align: center;
   padding: 1.5rem 1rem 1.25rem; background: var(--beam-bar); border: 1px solid var(--beam-line); border-radius: 4px;
-  transition: transform .15s ease, box-shadow .15s ease;
 }
-.organizer:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(0,0,0,.08); }
 .organizer-avatar { width: 96px; height: 96px; border-radius: 50%; margin: 0 0 .9rem; box-shadow: 0 0 0 4px #fff, 0 2px 6px rgba(0,0,0,.2); }
 .organizer-name { font-family: var(--beam-heading); font-weight: 700; font-size: 1.05rem; line-height: 1.3; color: var(--beam-ink); min-height: 2.6em; display: flex; align-items: center; }
 .organizer-name a { color: inherit; text-decoration: none; }
