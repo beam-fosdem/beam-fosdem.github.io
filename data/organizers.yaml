@@ -2,6 +2,7 @@
 # Fields: name, github (login, also used for the avatar), website, mastodon (full URL). Leave out what doesn't apply.
 - name: Arjan Scherpenisse
   github: arjan
+  website: https://magicdust.eu
 - name: Timmo Verlaan
   github: tverlaan
   mastodon: https://fosstodon.org/@timmoverlaan
