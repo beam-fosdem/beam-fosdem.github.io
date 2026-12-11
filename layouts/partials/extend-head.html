@@ -1,0 +1,15 @@
+{{/* Font Awesome 5: the content pages use <i class="fab fa-github"> etc. (as with the previous theme) */}}
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" crossorigin="anonymous">
+<style>
+  /* Icons in the content are coloured inline with color:black; keep them readable in dark mode. */
+  .dark .article-content i.fab[style*="color:black"],
+  .dark .article-content i.fab[style*="color: black"] { color: rgb(var(--color-neutral-100)) !important; }
+  .article-content i.fab { margin-left: .15em; }
+  /* Page subtitle (front matter "subtitle"), as shown by the previous theme. */
+  .page-subtitle { font-size: 1.25rem; margin: -.25rem 0 .5rem; }
+  /* Talk recordings: full content width, as before. */
+  .article-content video { width: 100%; height: auto; border-radius: .5rem; }
+  /* Home (profile layout): logo + title at the top instead of vertically centred, body text left-aligned. */
+  #main-content > article.h-full { height: auto; justify-content: flex-start; padding-top: 0; }
+  #main-content > article > section.prose { text-align: left; }
+</style>
