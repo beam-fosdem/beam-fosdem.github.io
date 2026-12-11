@@ -1,16 +1,21 @@
 {{/* Grid of organiser cards from data/organizers.yaml. */}}
 <div class="organizers not-prose">
   {{ range hugo.Data.organizers }}
+    {{ $o := . }}
     <div class="organizer">
-      {{ with .github }}<img class="organizer-avatar nozoom" src="https://github.com/{{ . }}.png?size=192" alt="" width="96" height="96" loading="lazy">{{ end }}
+      {{ with $o.github }}
+        {{ if $o.website }}<a href="{{ $o.website }}" class="organizer-avatar-link" tabindex="-1" aria-hidden="true">{{ end }}
+        <img class="organizer-avatar nozoom" src="https://github.com/{{ . }}.png?size=192" alt="" width="96" height="96" loading="lazy">
+        {{ if $o.website }}</a>{{ end }}
+      {{ end }}
       <div class="organizer-name">
-        {{ with .website }}<a href="{{ . }}">{{ end }}{{ .name }}{{ with .website }}</a>{{ end }}
+        {{ with $o.website }}<a href="{{ . }}">{{ $o.name }}</a>{{ else }}{{ $o.name }}{{ end }}
       </div>
       <div class="organizer-links">
-        {{ with .website }}<a href="{{ . }}" title="Website" aria-label="Website"><i class="fas fa-globe"></i></a>{{ end }}
-        {{ with .mastodon }}<a href="{{ . }}" title="Mastodon" aria-label="Mastodon" rel="me"><i class="fab fa-mastodon"></i></a>{{ end }}
-        {{ with .bluesky }}<a href="{{ . }}" title="Bluesky" aria-label="Bluesky"><i class="fab fa-bluesky"></i></a>{{ end }}
-        {{ with .github }}<a href="https://github.com/{{ . }}" title="GitHub" aria-label="GitHub"><i class="fab fa-github"></i></a>{{ end }}
+        {{ with $o.website }}<a href="{{ . }}" title="Website" aria-label="Website"><i class="fas fa-globe"></i></a>{{ end }}
+        {{ with $o.mastodon }}<a href="{{ . }}" title="Mastodon" aria-label="Mastodon" rel="me"><i class="fab fa-mastodon"></i></a>{{ end }}
+        {{ with $o.bluesky }}<a href="{{ . }}" title="Bluesky" aria-label="Bluesky"><i class="fab fa-bluesky"></i></a>{{ end }}
+        {{ with $o.github }}<a href="https://github.com/{{ . }}" title="GitHub" aria-label="GitHub"><i class="fab fa-github"></i></a>{{ end }}
       </div>
     </div>
   {{ end }}
