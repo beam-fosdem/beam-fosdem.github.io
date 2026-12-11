@@ -29,7 +29,7 @@ disableKinds = ["taxonomy", "term"]
   mainSections = ["post"]
 
   [params.header]
-    layout = "fixed-fill-blur"
+    layout = "beam"  # layouts/partials/header/beam.html
 
   [params.footer]
     showMenu = true
@@ -107,19 +107,25 @@ disableKinds = ["taxonomy", "term"]
   weight = 8
 
 [[menu.footer]]
-  name = "Email"
+  identifier = "footer-email"
+  name = ""
+  title = "Email"
   pre = "envelope"
   url = "mailto:erlang-devroom-manager@fosdem.org"
   weight = 1
 
 [[menu.footer]]
-  name = "GitHub"
+  identifier = "footer-github"
+  name = ""
+  title = "GitHub"
   pre = "github"
   url = "https://github.com/beam-fosdem/beam-fosdem.github.io"
   weight = 2
 
 [[menu.footer]]
-  name = "RSS"
+  identifier = "footer-rss"
+  name = ""
+  title = "RSS"
   pre = "rss"
   url = "/index.xml"
   weight = 3
