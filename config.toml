@@ -6,74 +6,126 @@ title         = "BEAM FOSDEM"
 canonifyurls  = true
 
 DefaultContentLanguage = "en"
-theme = "beautifulhugo"
-metaDataFormat = "yaml"
-pygmentsUseClasses = true
-pygmentCodeFences = true
+theme = "blowfish"
+enableEmoji = true
+disableKinds = ["taxonomy", "term"]
 
-[Params]
-  subtitle = "Erlang, Elixir, Gleam and Friends at FOSDEM'27"
-  logo = "img/fosdem_circle.png"
-  favicon = "img/fosdem.ico"
-  dateFormat = "January 2, 2006"
-  commit = false
-  rss = true
-  comments = true
-  table = false
-
-[Author]
-  # name = ""
-  email = "erlang-devroom-manager@fosdem.org"
-  github = "beam-fosdem/beam-fosdem.github.io"
-
-[[menu.main]]
-    name = "Call for Talks"
-    url = "call-for-talks"
-    weight = 1
-
-#[[menu.main]]
-#    name = "Schedule"
-#    url = "schedule"
-#    weight = 1
-
-#[[menu.main]]
-#    name = "Meetup"
-#    url = "meetup"
-#    weight = 2
-
-[[menu.main]]
-    name = "About Us"
-    url = "about-us"
-    weight = 3
-
-[[menu.main]]
-    identifier = "previous-editions"
-    name = "Previous Editions"
-    weight = 4
-
-[[menu.main]]
-    parent = "previous-editions"
-    name = "2026"
-    url = "2026-edition"
-    weight = 5
-
-[[menu.main]]
-    parent = "previous-editions"
-    name = "2024"
-    url = "2024-edition"
-    weight = 6
-
-[[menu.main]]
-    parent = "previous-editions"
-    name = "2023"
-    url = "2023-edition"
-    weight = 7
-
-[[menu.main]]
-    parent = "previous-editions"
-    name = "2020"
-    url = "2020-edition"
-    weight = 8
+[outputs]
+  home = ["HTML", "RSS"]
 
 [markup.goldmark.renderer]
-    unsafe= true
+  unsafe = true
+
+[markup.highlight]
+  noClasses = false
+
+[params]
+  colorScheme = "fosdem"
+  defaultAppearance = "light"
+  autoSwitchAppearance = true
+  enableSearch = false
+  enableCodeCopy = true
+  logo = "img/fosdem_circle.png"
+  mainSections = ["post"]
+
+  [params.header]
+    layout = "beam"  # layouts/partials/header/beam.html
+
+  [params.footer]
+    showMenu = true
+    showCopyright = true
+    showThemeAttribution = true
+    showAppearanceSwitcher = true
+    showScrollToTop = true
+
+  [params.homepage]
+    layout = "profile"
+    showRecent = false
+
+  [params.article]
+    showDate = false
+    showDateUpdated = false
+    showAuthor = false
+    showReadingTime = false
+    showWordCount = false
+    showPagination = false
+    showHeadingAnchors = true
+    showTableOfContents = false
+    showTaxonomies = false
+    showBreadcrumbs = false
+
+  [params.list]
+    showBreadcrumbs = false
+
+[params.author]
+  name = "BEAM FOSDEM"
+  image = "img/fosdem_circle.png"
+  headline = "Erlang, Elixir, Gleam and Friends at FOSDEM'27"
+
+[[menu.main]]
+  name = "Call for Talks"
+  url = "/call-for-talks/"
+  weight = 1
+
+#[[menu.main]]
+#  name = "Schedule"
+#  url = "/schedule/"
+#  weight = 1
+
+[[menu.main]]
+  name = "About Us"
+  url = "/about-us/"
+  weight = 3
+
+[[menu.main]]
+  identifier = "previous-editions"
+  name = "Previous Editions"
+  weight = 4
+
+[[menu.main]]
+  parent = "previous-editions"
+  name = "2026"
+  url = "/2026-edition/"
+  weight = 5
+
+[[menu.main]]
+  parent = "previous-editions"
+  name = "2024"
+  url = "/2024-edition/"
+  weight = 6
+
+[[menu.main]]
+  parent = "previous-editions"
+  name = "2023"
+  url = "/2023-edition/"
+  weight = 7
+
+[[menu.main]]
+  parent = "previous-editions"
+  name = "2020"
+  url = "/2020-edition/"
+  weight = 8
+
+[[menu.footer]]
+  identifier = "footer-email"
+  name = ""
+  title = "Email"
+  pre = "envelope"
+  url = "mailto:erlang-devroom-manager@fosdem.org"
+  weight = 1
+
+[[menu.footer]]
+  identifier = "footer-github"
+  name = ""
+  title = "GitHub"
+  pre = "github"
+  url = "https://github.com/beam-fosdem/beam-fosdem.github.io"
+  weight = 2
+
+[[menu.footer]]
+  identifier = "footer-rss"
+  name = ""
+  title = "RSS"
+  pre = "rss"
+  url = "/index.xml"
+  weight = 3

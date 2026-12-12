@@ -1,0 +1,26 @@
+# Organisers shown on the About Us page (shortcode: organizers).
+# Fields: name, github (login, also used for the avatar), website, mastodon and bluesky (full URLs). Leave out what doesn't apply.
+- name: Arjan Scherpenisse
+  github: arjan
+  website: https://magicdust.eu
+  bluesky: https://bsky.app/profile/acscherp.bsky.social
+- name: Timmo Verlaan
+  github: tverlaan
+  mastodon: https://fosstodon.org/@timmoverlaan
+  bluesky: https://bsky.app/profile/timmo.immo
+- name: Tonći Galić
+  github: Tuxified
+  mastodon: https://mastodon.social/@Tuxified
+  bluesky: https://bsky.app/profile/tuxified.bsky.social
+- name: Arnaldo Cesco
+  github: annopaolo
+  website: https://annopaolo.github.io/
+  mastodon: https://mastodon.bida.im/@annopaolo
+- name: Riccardo Binetti
+  github: rbino
+  website: https://rbino.com
+  mastodon: https://patavium.social/@rbino
+- name: Davide Bettio
+  github: bettio
+  website: https://uninstall.it/
+  mastodon: https://fosstodon.org/@bettio
