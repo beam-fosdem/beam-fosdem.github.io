@@ -1,6 +1,8 @@
 {{/* Fonts of the previous site (Open Sans for headings/navigation, Lora for body text). */}}
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400&family=Open+Sans:wght@300;400;700;800&display=swap">
+{{/* Self-hosted and preloaded so the text doesn't flash in a fallback font on load. */}}
+<link rel="preload" href="{{ "fonts/lora-roman-latin.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ "fonts/lora-italic-latin.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ "fonts/open-sans-roman-latin.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ "fonts/fonts.css" | relURL }}">
 {{/* Font Awesome 6 (also understands the v5 class names the content pages use, e.g. <i class="fab fa-github">). */}}
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">

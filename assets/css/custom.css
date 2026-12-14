@@ -38,9 +38,15 @@ h1, h2, h3, h4, h5, h6,
   font-family: var(--beam-heading); font-weight: 800; font-size: 12px;
   letter-spacing: 1px; text-transform: uppercase; color: var(--beam-ink);
 }
+/* The header bar sticks to the top while scrolling (body must grow for sticky to hold). */
+body { height: auto; min-height: 100vh; }
+header:has(> .beam-header) { position: sticky; top: 0; z-index: 50; }
+
 @media (max-width: 767px) {
-  .beam-header-inner { height: 64px; }
-  .beam-logo { width: 72px; height: 72px; top: 14px; padding: 4px; }
+  /* Mobile: the logo sits beside the title, inside the bar. */
+  .beam-header-inner { height: 64px; padding: 0 1rem; }
+  .beam-logo { position: static; transform: none; order: -1; flex: none; width: 48px; height: 48px; padding: 3px; margin-right: .6rem; }
+  .beam-brand { font-size: 1rem; }
 }
 
 /* ---- Page titles: big, centred, with a short rule above the subtitle ---- */
@@ -95,8 +101,6 @@ h1, h2, h3, h4, h5, h6,
 .dark .article-content i.fab[style*="color:black"],
 .dark .article-content i.fab[style*="color: black"] { color: rgb(var(--color-neutral-100)) !important; }
 
-/* Small screens: the centred logo leaves no room for the title text. */
-@media (max-width: 479px) { .beam-brand { visibility: hidden; } }
 /* Less space between the page subtitle and the content. */
 #single_header > div { margin-bottom: 0; }
 
@@ -119,3 +123,17 @@ h1, h2, h3, h4, h5, h6,
   transition: background .15s ease;
 }
 .organizer-links a:hover { background: rgb(var(--color-primary-600)); }
+
+/* ---- Schedule: lightning talks grouped under a small heading on a light grey band ---- */
+table.schedule tbody.lightning td,
+table.schedule tbody.lightning th { background: var(--beam-bar); }
+table.schedule tr.group-heading th {
+  font-family: var(--beam-heading); font-weight: 700; font-size: 12px;
+  text-transform: uppercase; letter-spacing: .05em; text-align: left;
+  color: var(--beam-ink); padding-top: .6em; padding-bottom: .3em;
+}
+table.schedule { border-left: 1px solid var(--beam-line); border-right: 1px solid var(--beam-line); border-collapse: collapse; }
+table.schedule th, table.schedule td { padding: .5em .75em; }
+table.schedule tr.group-heading th { padding-top: .6em; padding-bottom: .3em; }
+table.schedule td:first-child, table.schedule thead th:first-child { width: 8.5em; white-space: nowrap; }
+table.schedule { border-bottom: 1px solid var(--tw-prose-th-borders, #808080); }
