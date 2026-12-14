@@ -11,10 +11,10 @@ Saturday (afternoon), 30th January 2027.
 
 ### Where
 
-[ULB Campus Solbosch (Brussels, Belgium)](https://www.openstreetmap.org/node/1632534522).
+[ULB Campus Solbosch (Brussels, Belgium)](https://www.openstreetmap.org/node/1632534522), room **AY 2.112** ([map](https://nav.fosdem.org/l/ay2112/)).
 
-### Call for Talks
+### Schedule
 
-The [Call for Talks](/call-for-talks/) are now open! You have until the 3rd of December to submit. We're looking forward to your talk proposals and hope to see you in Brussels!
+The [Call for Talks](/call-for-talks/) has closed. Thank you to everyone who submitted a proposal! Have a look at the [schedule](/schedule/) — we hope to see you in Brussels!
 
 Last, but not least, be aware of FOSDEM’s [Code of Conduct](https://fosdem.org/2027/practical/conduct/).

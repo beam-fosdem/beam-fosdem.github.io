@@ -5,11 +5,9 @@ date: "2026-10-21"
 comments: false
 ---
 
-<!--
 {{% center %}}
 ⚠️ _The Call for Talks has officially ended. You can find the final schedule [here](/schedule)_ ⚠️
 {{% /center %}}
--->
 
 The Erlang, Elixir, Gleam and Friends Devroom will take place in person at FOSDEM on **Saturday (afternoon), 30th January 2027**.
 

@@ -2,7 +2,7 @@ baseurl       = "https://beam-fosdem.dev"
 contentdir    = "content"
 layoutdir     = "layouts"
 publishdir    = "public"
-title         = "BEAM FOSDEM"
+title         = "BEAM FOSDEM ’27"
 canonifyurls  = true
 
 DefaultContentLanguage = "en"
@@ -63,14 +63,9 @@ disableKinds = ["taxonomy", "term"]
   headline = "Erlang, Elixir, Gleam and Friends at FOSDEM'27"
 
 [[menu.main]]
-  name = "Call for Talks"
-  url = "/call-for-talks/"
-  weight = 1
-
-#[[menu.main]]
-#  name = "Schedule"
-#  url = "/schedule/"
-#  weight = 1
+  name = "Schedule"
+  url = "/schedule/"
+  weight = 2
 
 [[menu.main]]
   name = "About Us"
