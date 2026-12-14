@@ -1,23 +1,35 @@
 ---
 title: Schedule
-date: "2025-01-24"
+date: "2026-12-11"
 comments: false
 table: true
 ---
 
-This is not a regular devroom, this is a distributed devroom. Talks will be held in different tracks and different days.
+The BEAM devroom — Erlang, Elixir, Gleam and Friends — is back for FOSDEM 2027!
 
-Here is the schedule:
+**Saturday 30 January 2027** · room **AY 2.112** ([map](https://nav.fosdem.org/l/ay2112/)) · all times in CET (Europe/Brussels).
 
-|               | Track | Title | Speaker |
-|---------------|-------|-------|---------|
-| H.1309 Saturday 13:00-13:30 | [Browser and web platform](https://fosdem.org/2026/schedule/track/browser-and-web-platform/) | [Making Web Components work: a framework's perspective.](https://fosdem.org/2026/schedule/event/9MJ8LX-making-web-components-work/) | Hayleigh Thompson |
-| UB2.252A Saturday 14:25-14:45 | [Databases](https://fosdem.org/2026/schedule/track/databases/) | [You do not need an ORM](https://fosdem.org/2026/schedule/event/F9Y7ZY-you-do-not-need-an-orm/) | [Giacomo Cavalieri](https://giacomocavalieri.me/) |
-| UD2.218A Saturday 15:40-16:10 | [Funding the FOSS Ecosystem](https://fosdem.org/2026/schedule/track/funding-the-foss-ecosystem/) | [Build your funding toolkit](https://fosdem.org/2026/schedule/event/LU39SH-foss-funding-tools/) | [DanJ](https://fosdem.org/2026/schedule/speaker/danj/) |
-| UA2.114 Saturday 15:55-16:15| [CRA in practice](https://fosdem.org/2026/schedule/track/cra-in-practice/) | [Erlang/OTP’s journey toward CRA compliance](https://fosdem.org/2026/schedule/event/JFJV3R-story-of-the-erlang-journey-towards-cra-compliance/) | Kiko Fernandez-Reyes |
-| H.2215 Saturday 17:10-17:30| [Social Web](https://fosdem.org/2026/schedule/track/social-web/) | [Bonfire: Building Modular, Consentful, and Federated Social Networks](https://fosdem.org/2026/schedule/event/3QHALR-bonfire_building_modular_consentful_and_federated_social_networks/) | Mayel de Borniol, ivan minutillo |
-| K.3.401 Sunday 10:30-10:55 | [DNS](https://fosdem.org/2026/schedule/track/dns/) | [Anatomy of a Resilient Nameserver: Concurrency, Resolution, and Protection](https://fosdem.org/2026/schedule/event/BLLW9C-anatomy-of-a-resilient-nameserver/) | [Nelson Vides](https://videsnelson.com/)
-| K.3.201 Sunday 11:30-12:00 | [Local-First, sync engines, CRDTs](https://fosdem.org/2026/schedule/track/local-first/) | [ElectricSQL: Query-driven Sync in TanStack DBs](https://fosdem.org/2026/schedule/event/9XHSYE-electricsql-query-driven-sync-in-tanstack-db/) | Kevin De Porre |
-| H.2215 Sunday 12:00-12:15 | [/dev/random](https://fosdem.org/2026/schedule/track/dev-random/) | [AtomVM: Elixir, Erlang, and Gleam on Microcontrollers](https://fosdem.org/2026/schedule/event/YP97YR-atomvm_elixir_erlang_and_gleam_on_microcontrollers/) | [Davide Bettio](https://uninstall.it/) |
-| UA2.220 Sunday 13:40-14:05 | [Music Production](https://fosdem.org/2026/schedule/track/music-production/) | [midiMESH: Network MIDI with Elixir on ESP32 via AtomVM](https://fosdem.org/2026/schedule/event/QQRETA-midimesh_network_midi_with_elixir_on_esp32_via_atomvm/) | [Asep Bagja Priandana](https://www.asepbagja.com/) |
-| AW.1.126 Sunday 14:45-15:15 | [Decentralized Communication](https://fosdem.org/2026/schedule/track/decentralised-communication/) | [Bonfire: Modular Communication Tools on the Open Social Web](https://fosdem.org/2026/schedule/event/LSUYXG-bonfire_modular_communication_tools_on_the_open_social_web/) | Mayel de Borniol, ivan minutillo |
+<table class="schedule">
+  <thead><tr><th>Time</th><th>Talk</th><th>Speaker</th></tr></thead>
+  <tbody>
+    <tr><td>14:45–15:05</td><td><a href="https://pretalx.fosdem.org/fosdem-2027/talk/review/8UARGLXHXDKGZDDEUFGMSVXBFTWBH8VU">A Map of the Erlang Ecosystem</a></td><td>DanJ</td></tr>
+    <tr><td>15:10–15:30</td><td><em>To be confirmed</em></td><td></td></tr>
+    <tr><td>15:35–15:55</td><td><a href="https://pretalx.fosdem.org/fosdem-2027/talk/review/9PJLLRQNUW9VWV8ESVBUMEYH87WM7DJB">The Unsung Benefits of the BEAM</a></td><td>Brujo Benavides</td></tr>
+    <tr><td>16:00–16:20</td><td><a href="https://pretalx.fosdem.org/fosdem-2027/talk/review/G8REK7JWTQLEAUDTPKMMYN3779KRSLFP">Optimizing AtomVM until it beats BEAM on erlc and elixirc, one file at a time</a></td><td>Paul Guyot</td></tr>
+    <tr><td>16:25–16:45</td><td><a href="https://pretalx.fosdem.org/fosdem-2027/talk/review/PDAMHLUJYL8SYVLKTUVSUVQEY8Z7LS3Z">Karuta: Unifying Computation on the BEAM</a></td><td>Eduardo Lemos, Marcos Magueta</td></tr>
+    <tr><td>16:50–17:10</td><td><a href="https://pretalx.fosdem.org/fosdem-2027/talk/review/N7MMHQZGCEMZNAMHKCFXNBGMQFSH8UGD">Built to Stay Up: Fast BEAM Code on Someone Else's Roads</a></td><td>Nelson Vides</td></tr>
+    <tr><td>17:15–17:35</td><td><a href="https://pretalx.fosdem.org/fosdem-2027/talk/review/LBLRGENQXL9KZNWL8RHYVSABXKRXDDYA">Gleam projects I love</a></td><td>Rebecca Reusch</td></tr>
+  </tbody>
+  <tbody class="lightning">
+    <tr class="group-heading"><td></td><th colspan="2">⚡ Lightning talks · 5 min each</th></tr>
+    <tr><td>17:40–17:45</td><td><a href="https://pretalx.fosdem.org/fosdem-2027/talk/review/NM33WY7JQKKTYWMWTP9XGMZKDMMDFHM7">A '70s architecture, an '80s protocol and letting it crash: Discovering (Gleam) OTP by building an IRC server</a></td><td>Kai Ito</td></tr>
+    <tr><td>17:45–17:50</td><td><a href="https://pretalx.fosdem.org/fosdem-2027/talk/review/EQKMKTPUELTMP3CRTD9YMDLMUZQARPJX">Erlang-Red: visually coding the BEAM</a></td><td>Gerrit</td></tr>
+    <tr><td>17:50–17:55</td><td><a href="https://pretalx.fosdem.org/fosdem-2027/talk/review/JVYT73KN9UK7PRQBLW7QQRHVX9WKL7LZ">Erlang Oddities</a></td><td>Brujo Benavides</td></tr>
+    <tr><td>17:55–18:00</td><td><a href="https://pretalx.fosdem.org/fosdem-2027/talk/review/N3ZVTWSVKCGQWCRBQ8GXLDG79TDSMCM3">Teaching an old dog old tricks: the first 100% BEAM regex engine</a></td><td>Arnaldo Cesco</td></tr>
+    <tr><td>18:00–18:05</td><td><em>To be confirmed</em></td><td></td></tr>
+    <tr><td>18:05–18:10</td><td><em>To be confirmed</em></td><td></td></tr>
+  </tbody>
+  <tbody>
+    <tr><td>18:10–18:30</td><td><a href="https://pretalx.fosdem.org/fosdem-2027/talk/review/WWLJXDZMJCM9RHSSJCKUVPZADMBDZNWP">Minecraft running on the beam</a></td><td>Alex Hinde</td></tr>
+  </tbody>
+</table>
