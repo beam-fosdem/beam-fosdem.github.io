@@ -21,7 +21,7 @@ The BEAM devroom — Erlang, Elixir, Gleam and Friends — is back for FOSDEM 20
     <tr><td>17:15–17:35</td><td><a href="https://pretalx.fosdem.org/fosdem-2027/talk/review/LBLRGENQXL9KZNWL8RHYVSABXKRXDDYA">Gleam projects I love</a></td><td>Rebecca Reusch</td></tr>
   </tbody>
   <tbody class="lightning">
-    <tr class="group-heading"><td></td><th colspan="2">⚡ Lightning talks · 5 min each</th></tr>
+    <tr class="group-heading"><td></td><th colspan="2">⚡ Lightning talks</th></tr>
     <tr><td>17:40–17:45</td><td><a href="https://pretalx.fosdem.org/fosdem-2027/talk/review/NM33WY7JQKKTYWMWTP9XGMZKDMMDFHM7">A '70s architecture, an '80s protocol and letting it crash: Discovering (Gleam) OTP by building an IRC server</a></td><td>Kai Ito</td></tr>
     <tr><td>17:45–17:50</td><td><a href="https://pretalx.fosdem.org/fosdem-2027/talk/review/EQKMKTPUELTMP3CRTD9YMDLMUZQARPJX">Erlang-Red: visually coding the BEAM</a></td><td>Gerrit</td></tr>
     <tr><td>17:50–17:55</td><td><a href="https://pretalx.fosdem.org/fosdem-2027/talk/review/JVYT73KN9UK7PRQBLW7QQRHVX9WKL7LZ">Erlang Oddities</a></td><td>Brujo Benavides</td></tr>
